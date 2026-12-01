@@ -73,12 +73,12 @@
     });
     translate();
     translateMetadata();
-    if (save) { try { localStorage.setItem('language', language); } catch {} }
+    if (save) { try { sessionStorage.setItem('language', language); } catch {} }
     document.dispatchEvent(new CustomEvent('site:language', { detail: { language } }));
   }
   window.SITE_I18N = { text, translate, setLanguage, get language() { return language; } };
   document.querySelectorAll('[data-language-select]').forEach(select => select.addEventListener('change', () => setLanguage(select.value, true)));
   let saved = 'en';
-  try { saved = localStorage.getItem('language') || 'en'; } catch {}
+  try { localStorage.removeItem('language'); saved = sessionStorage.getItem('language') || 'en'; } catch {}
   setLanguage(saved);
 })();
