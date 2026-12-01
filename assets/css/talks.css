@@ -169,6 +169,8 @@
 .talk-pibic .talk-actions { margin-top: 22px; gap: 8px; }
 .talks-page .talk-pibic .talk-actions a { background: transparent; color: var(--ink); border-color: var(--line); }
 .talks-page .talk-pibic .talk-actions .talk-pibic-watch { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+:root[data-theme="dark"] .talks-page .talk-pibic .talk-actions .talk-pibic-watch { background: var(--accent-soft); color: var(--accent); }
+:root[data-theme="dark"] .talks-page .talk-pibic .talk-actions .talk-pibic-watch:hover { background: #8f250c; border-color: #fbba72; color: #fdd2a1; }
 .talks-page .talk-pibic .talk-actions a:hover { border-color: var(--accent); }
 .talk-pibic-resources { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 10px; }
 .talk-pibic-resource { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-size: .8rem; text-underline-offset: 4px; }
@@ -177,7 +179,7 @@
 .talk-pibic-preview { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); cursor: pointer; }
 .talk-pibic-preview[hidden], .talk-pibic-inline[hidden] { display: none; }
 .talk-pibic-preview img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.talk-pibic-play { position: absolute; bottom: 16px; right: 16px; display: flex; align-items: center; gap: 10px; padding: 10px 16px; background: var(--accent); color: var(--bg); font: 600 .85rem var(--sans); border-radius: 3px; }
+.talk-pibic-play { position: absolute; bottom: 16px; right: 16px; display: flex; align-items: center; gap: 10px; padding: 10px 16px; border: 1px solid #fbba72; background: #3d160b; color: #fbba72; transition: background-color .2s ease, color .2s ease, transform .2s ease; font: 600 .85rem var(--sans); border-radius: 3px; }
 .talk-pibic-play > span:first-child { font-size: 1.5rem; }
 .talk-pibic-video figcaption { margin-top: 10px; color: var(--muted); font-size: .8rem; }
 .talk-pibic-inline { display: block; width: 100%; aspect-ratio: 16 / 9; }
@@ -242,7 +244,7 @@
 #sys2025-recording .video-preview:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .talk-recording-play { bottom: clamp(14px, 2.4vw, 28px); right: clamp(14px, 2.4vw, 28px); gap: 12px; padding: 16px 28px 16px 22px; font-size: 1.05rem; box-shadow: 0 8px 28px #0007; transition: background-color .2s ease, transform .2s ease; }
 .talk-recording-play > span:first-child { font-size: 1.5rem; line-height: 1; }
-#sys2025-recording .video-preview:is(:hover, :focus-visible) .talk-recording-play { background: var(--accent-strong); transform: translateY(-2px); }
+:is(#sys2025-recording .video-preview, .talk-pibic-preview):is(:hover, :focus-visible) .talk-pibic-play { background: #8f250c; color: #fdd2a1; transform: translateY(-2px); }
 @media (max-width: 560px) {
   .talk-recording-play { padding: 10px 16px 10px 14px; font-size: .85rem; gap: 8px; }
   .talk-recording-play > span:first-child { font-size: 1.1rem; }
