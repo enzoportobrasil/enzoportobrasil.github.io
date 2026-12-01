@@ -36,7 +36,7 @@ body.has-certificate-viewer { overflow: hidden; }
 .certificate-viewer-open {
   flex: none;
   font-size: .82rem;
-  color: var(--accent, #0b6d69);
+  color: var(--accent, #bb4d00);
   text-underline-offset: 4px;
   white-space: nowrap;
 }
