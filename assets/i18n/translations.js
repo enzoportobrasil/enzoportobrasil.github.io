@@ -605,6 +605,7 @@ Interdisciplinary work connecting statistical and data science practice with edu
 Uncertainty may tell us more than we expect|A incerteza pode nos dizer mais do que imaginamos|La incertidumbre puede decirnos más de lo que imaginamos
 Environmental extremes and solar observations, extending statistical inquiry toward astronomy and cosmology.|Extremos ambientais e observações solares, levando a investigação estatística em direção à astronomia e à cosmologia.|Extremos ambientales y observaciones solares, que extienden la indagación estadística hacia la astronomía y la cosmología.
 Still curious. Still learning. Still wondering.|Ainda curioso. Ainda aprendendo. Ainda me perguntando.|Todavía curioso. Todavía aprendiendo. Todavía preguntándome.
+Last updated|Última atualização|Última actualización
 If you have any questions, feel free to get in touch :D|Se tiver alguma dúvida, fique à vontade para entrar em contato :D|Si tienes alguna pregunta, no dudes en escribirme :D
 Enzo Porto Brasil|Enzo Porto Brasil|Enzo Porto Brasil
 Statistics, Extremes & Physical Systems|Estatística, extremos e sistemas físicos|Estadística, extremos y sistemas físicos

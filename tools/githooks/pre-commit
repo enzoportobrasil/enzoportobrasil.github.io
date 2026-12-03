@@ -1,0 +1,9 @@
+#!/bin/sh
+# Stamp today's date as the site's "Last updated" date (footer of every page).
+# Enable once per clone:  git config core.hooksPath tools/githooks
+config=assets/js/site-config.js
+today=$(date +%Y-%m-%d)
+git diff --cached --quiet && exit 0
+grep -q "lastUpdated: \"$today\"" "$config" && exit 0
+sed -i "s/lastUpdated: \"[0-9-]*\"/lastUpdated: \"$today\"/" "$config"
+git add "$config"

@@ -8,5 +8,7 @@ window.SITE_CONFIG = {
   orcid: "",
   scholar: "",
   cvPdf: "",
-  siteUrl: "https://enzoportobrasil.github.io/"
+  siteUrl: "https://enzoportobrasil.github.io/",
+  // Stamped by tools/githooks/pre-commit on every commit (YYYY-MM-DD, Brasília date).
+  lastUpdated: "2026-12-03"
 };

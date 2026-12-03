@@ -305,6 +305,9 @@ h1, h2, h3, p { overflow-wrap: break-word; }
 .footer-links a { color: rgba(246,236,226,.76); font-size: .8rem; text-decoration: none; }
 .footer-links a:hover { color: #fff; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 20px; margin-top: 70px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.14); color: rgba(246,236,226,.55); font-size: .72rem; }
+.footer-bottom { flex-wrap: wrap; }
+/* "Last updated" sits on its own line, directly above the copyright, in the same type and colour. */
+.footer-updated { order: -1; width: 100%; margin-bottom: -14px; }
 
 [data-reveal].reveal-ready { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 [data-reveal].is-visible { opacity: 1; transform: none; }

@@ -105,6 +105,29 @@
     el.textContent = new Date().getFullYear();
   });
 
+  // Footer "Last updated": one date in site-config.js, written as "3 December, 2026",
+  // "3 de dezembro de 2026" or "3 de diciembre de 2026" to match the page language.
+  const updated = /^(\d{4})-(\d{2})-(\d{2})$/.exec(config.lastUpdated || '');
+  const updatedSlots = document.querySelectorAll('[data-last-updated]');
+  if (updated && updatedSlots.length) {
+    const date = new Date(Date.UTC(+updated[1], +updated[2] - 1, +updated[3]));
+    const formatDate = () => {
+      const language = window.SITE_I18N?.language || 'en';
+      const locale = { en: 'en-GB', pt: 'pt-BR', es: 'es' }[language] || 'en-GB';
+      const parts = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).formatToParts(date);
+      const part = type => parts.find(item => item.type === type).value;
+      return language === 'en' ? `${part('day')} ${part('month')}, ${part('year')}` : parts.map(item => item.value).join('');
+    };
+    const render = () => updatedSlots.forEach((slot) => {
+      const time = slot.querySelector('time');
+      time.dateTime = config.lastUpdated;
+      time.textContent = formatDate();
+      slot.hidden = false;
+    });
+    render();
+    document.addEventListener('site:language', render);
+  }
+
   // Reveal motion, respecting reduced motion.
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const items = document.querySelectorAll('[data-reveal]');
