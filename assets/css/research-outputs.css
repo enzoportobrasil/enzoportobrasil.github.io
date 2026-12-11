@@ -9,7 +9,7 @@
 .research-outputs-page .outputs-hero-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: end; }
 .research-outputs-page .outputs-hero h1 { max-width: 9ch; margin-top: 0; font-size: clamp(4.1rem, 8.7vw, 8.5rem); line-height: .96; }
 .research-outputs-page:lang(pt-BR) .outputs-hero h1,
-.research-outpassets/css/research-outputs.cssuts-page:lang(es) .outputs-hero h1 { max-width: 100%; font-size: clamp(3rem, 6vw, 6.4rem); }
+.research-outputs-page:lang(es) .outputs-hero h1 { max-width: 100%; font-size: clamp(3rem, 6vw, 6.4rem); }
 .research-outputs-page .outputs-hero .lead { max-width: 31ch; margin: 0 0 8px; line-height: 1.65; }
 
 .research-outputs-page .outputs-block { padding-block: clamp(3rem, 5vw, 5rem); }

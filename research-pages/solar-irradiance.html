@@ -53,7 +53,7 @@
 <p class="research-byline">Enzo Porto Brasil and collaborators<span>University of Brasília (UnB), 2025–2026</span>
 </p>
 <div class="hero-actions">
-<a class="button primary" href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/abstract">Read article (Frontiers) ↗</a>
+<a class="button primary" href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/full">Read article (Frontiers) ↗</a>
 <a href="#research-outputs">Talks and posters ↓</a>
 </div>
 </div>
@@ -64,7 +64,7 @@
 <img src="../assets/img/research/04-sorce/web/dataset-overview-1600.webp" srcset="../assets/img/research/04-sorce/web/dataset-overview-800.webp 800w, ../assets/img/research/04-sorce/web/dataset-overview-1600.webp 1600w, ../assets/img/research/04-sorce/web/dataset-overview-2400.webp 2400w" sizes="(max-width: 850px) calc(100vw - 36px), 1080px" width="1600" height="624" loading="eager" decoding="async" alt="Overview of solar irradiance, logarithmic changes, reported uncertainty and Brasília air-density extremes over the 2005–2019 study period.">
 </a>
 <figcaption>
-<span class="figure-number">FIG. 01</span>The broader research line: SORCE observations and uncertainty alongside INMET derived air density. The Lyman-alpha panel provides historical context; the preprint analyses the XPS 0.1–7.0 nm band. The air density maxima are shifted upward by 0.02 kg/m³ for visual separation, as marked in the original. <a href="../assets/img/research/04-sorce/dataset_sorce_inmet_joint_extremes.png">Open source ↗</a>
+<span class="figure-number">FIG. 01</span>The broader research line: SORCE observations and uncertainty alongside INMET derived air density. The Lyman-alpha panel provides historical context; the article analyses the XPS 0.1–7.0 nm band. The air density maxima are shifted upward by 0.02 kg/m³ for visual separation, as marked in the original. <a href="../assets/img/research/04-sorce/dataset_sorce_inmet_joint_extremes.png">Open source ↗</a>
 </figcaption>
 </figure>
 </div>
@@ -75,8 +75,8 @@
 <p>The core study uses daily, band-integrated irradiance from photodiode 7 of NASA’s Solar Radiation and Climate Experiment / X-Ray Photometer System (SORCE/XPS), covering 2005–2019. Daily logarithmic changes put relative increases and reductions on a common, dimensionless scale.</p>
 <p>The statistical question concerns the tails of this processed record: how to describe unusually large changes, assess the fit, and express their recurrence without overstating what fifteen years of observations can support.</p>
 <h2>From observations to tail inference</h2>
-<p>A regular daily series is constructed by linear interpolation. Stationary GEV models are fitted to block extremes by maximum likelihood, with probability weighted moments as a sensitivity check. Autocorrelation and Ljung–Box diagnostics guide the choice of block lengths.</p>
-<p>Reported measurement precision and absolute uncertainty inform the interpretation; they are not propagated through the preprint’s likelihood. Gaps, interpolation and the stationarity assumption remain part of the inferential context.</p>
+<p>Daily changes are computed only between consecutive days that were both observed and passed a consistency check; missing days are not filled in the main analysis. Stationary GEV models are fitted to block extremes by maximum likelihood. The block lengths are reference choices, informed but not selected by autocorrelation and Ljung–Box diagnostics, and their influence is assessed in sensitivity analyses.</p>
+<p>Reported measurement precision and absolute uncertainty inform the interpretation; they are not propagated through the GEV likelihood. Gaps, block length and the stationarity assumption remain part of the inferential context.</p>
 </article>
 <aside class="project-aside" aria-label="SORCE study metadata">
 <h3>Observations</h3>
@@ -97,18 +97,18 @@
 </section>
 <article class="container sorce-story" aria-label="Tail results and connected research">
 <section class="research-section" id="both-tails">
-<span class="section-label">The SORCE/XPS preprint</span>
+<span class="section-label">The SORCE/XPS article</span>
 <h2>Increases and reductions deserve separate attention</h2>
-<p>The upper and lower tails are fitted separately, using different block lengths selected from the dependence diagnostics. Return levels describe recurrence under these stationary models, not a schedule of future solar events.</p>
+<p>The upper and lower tails are fitted separately, using different reference block lengths. Return levels describe recurrence under these stationary models, not a schedule of future solar events.</p>
 <section class="sorce-tail" aria-labelledby="upper-tail">
 <h3 id="upper-tail">Upper tail: extreme increases</h3>
 <p>Maxima of daily log-changes are taken over 60-day blocks. The density and quantile diagnostics assess the fit; the return-level curve shows how inference becomes less precise beyond the observed record.</p>
 <figure class="research-figure">
-<a href="https://arxiv.org/pdf/2608.30878" aria-label="Open source for GEV density fit, quantile diagnostic and return-level curve with uncertainty bands for 60-day block maxima.">
-<img src="../assets/img/research/detail-figures/solar-tail-fit-1600.webp" srcset="../assets/img/research/detail-figures/solar-tail-fit-800.webp 800w, ../assets/img/research/detail-figures/solar-tail-fit-1600.webp 1600w" sizes="(max-width: 850px) calc(100vw - 36px), 820px" width="1600" height="673" loading="lazy" decoding="async" alt="GEV density fit, quantile diagnostic and return-level curve with uncertainty bands for 60-day block maxima.">
+<a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/full" aria-label="Open source for GEV density fit, quantile diagnostic and return-level curve with uncertainty bands for 60-day block maxima.">
+<img src="../assets/img/research/detail-figures/solar-tail-fit-1600.webp" srcset="../assets/img/research/detail-figures/solar-tail-fit-800.webp 800w, ../assets/img/research/detail-figures/solar-tail-fit-1600.webp 1600w" sizes="(max-width: 850px) calc(100vw - 36px), 820px" width="1600" height="701" loading="lazy" decoding="async" alt="GEV density fit, quantile diagnostic and return-level curve with uncertainty bands for 60-day block maxima.">
 </a>
 <figcaption>
-<span class="figure-number">FIG. 02</span>Upper tail: GEV density fit, quantile diagnostic and annualized return levels for 60-day block maxima. Bands show uncertainty in the quantile and return-level estimates. Preprint, Figure 4. <a href="https://arxiv.org/pdf/2608.30878#page=8">Open source ↗</a>
+<span class="figure-number">FIG. 02</span>Upper tail: GEV density fit, quantile diagnostic and annualized return levels for 60-day block maxima. Bands show uncertainty in the quantile and return-level estimates. Published article, Figure 4. <a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/full">Open source ↗</a>
 </figcaption>
 </figure>
 </section>
@@ -116,27 +116,27 @@
 <h3 id="lower-tail">Lower tail: extreme reductions</h3>
 <p>For 15-day blocks, the minimum daily log-change is multiplied by −1 so that the magnitude of a reduction can be modelled as an upper extreme. Positive levels in this transformed plot therefore refer to decreases in irradiance on the original scale.</p>
 <figure class="research-figure">
-<a href="https://arxiv.org/pdf/2608.30878#page=8" aria-label="Open full-size source: GEV density, quantile diagnostic and annualized return levels for sign-reversed 15-day block minima of daily irradiance log-changes.">
-<img src="../assets/img/research/04-sorce/web/lower-tail-fit-1600.webp" srcset="../assets/img/research/04-sorce/web/lower-tail-fit-800.webp 800w, ../assets/img/research/04-sorce/web/lower-tail-fit-1600.webp 1600w" sizes="(max-width: 850px) calc(100vw - 36px), 1080px" width="1600" height="673" loading="lazy" decoding="async" alt="GEV density, quantile diagnostic and annualized return levels for sign-reversed 15-day block minima of daily irradiance log-changes.">
+<a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/full" aria-label="Open source for GEV density, quantile diagnostic and annualized return levels for sign-reversed 15-day block minima of daily irradiance log-changes.">
+<img src="../assets/img/research/04-sorce/web/lower-tail-fit-1600.webp" srcset="../assets/img/research/04-sorce/web/lower-tail-fit-800.webp 800w, ../assets/img/research/04-sorce/web/lower-tail-fit-1600.webp 1600w" sizes="(max-width: 850px) calc(100vw - 36px), 1080px" width="1600" height="701" loading="lazy" decoding="async" alt="GEV density, quantile diagnostic and annualized return levels for sign-reversed 15-day block minima of daily irradiance log-changes.">
 </a>
 <figcaption>
-<span class="figure-number">FIG. 03</span>Lower tail: diagnostics and return levels for transformed 15-day block minima. The transformation reverses the sign of the minimum log-change. Preprint, Figure 5. <a href="https://arxiv.org/pdf/2608.30878#page=8">Open source ↗</a>
+<span class="figure-number">FIG. 03</span>Lower tail: diagnostics and return levels for transformed 15-day block minima. The transformation reverses the sign of the minimum log-change. Published article, Figure 5. <a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/full">Open source ↗</a>
 </figcaption>
 </figure>
 </section>
-<p class="research-note">The positive fitted shape estimates are compatible with heavy tails under these block constructions. Their difference is descriptive: the unequal block lengths do not support a formal test of tail asymmetry. Long-period return levels depend on extrapolation and do not define physical limits for solar emission.</p>
+<p class="research-note">The fitted shape estimates are 0.2254 for the maxima and 0.3454 for the transformed minima, compatible with heavy tails under these block constructions; the upper-tail estimate is sensitive to a few influential blocks. The difference between the two is descriptive: the unequal block lengths do not support a formal test of tail asymmetry. Long-period return levels depend on extrapolation and do not define physical limits for solar emission.</p>
 </section>
 <section class="research-section" id="connected-analysis">
 <span class="section-label">Connected solar–atmospheric work</span>
 <h2>Where marginal shape meets dependence</h2>
-<p>The related presentations pair SORCE irradiance and its reported uncertainty with air density derived from INMET temperature, pressure and humidity observations in Brasília. This is a multivariate extension of the research line, distinct from the univariate SORCE/XPS preprint.</p>
+<p>The related presentations pair SORCE irradiance and its reported uncertainty with air density derived from INMET temperature, pressure and humidity observations in Brasília. This is a multivariate extension of the research line, distinct from the univariate SORCE/XPS article.</p>
 <p>GEV and BGEV fits describe the marginal extremes before copulas are used to model dependence and joint risk measures. The comparison below shows why one marginal family need not suit every variable: bimodal structure appears in the air density maxima and absolute uncertainty minima illustrated here.</p>
 <figure class="research-figure">
 <a href="../assets/img/research/04-sorce/extremes_distribution_plots.pdf" aria-label="Open full-size source: Six marginal-density panels: maxima and minima of irradiance log-changes, air density and absolute uncertainty, with GEV and selected BGEV fits.">
 <img src="../assets/img/research/04-sorce/web/distribution-comparison-1600.webp" srcset="../assets/img/research/04-sorce/web/distribution-comparison-800.webp 800w, ../assets/img/research/04-sorce/web/distribution-comparison-1600.webp 1600w, ../assets/img/research/04-sorce/web/distribution-comparison-2400.webp 2400w" sizes="(max-width: 850px) calc(100vw - 36px), 1080px" width="1600" height="686" loading="lazy" decoding="async" alt="Six marginal-density panels: maxima and minima of irradiance log-changes, air density and absolute uncertainty, with GEV and selected BGEV fits.">
 </a>
 <figcaption>
-<span class="figure-number">FIG. 04</span>Presentation-material comparison of GEV and BGEV fits across three variables and both tails. The original parameter labels and signed-minimum convention are retained; these panels are separate from the preprint diagnostics above. <a href="../assets/img/research/04-sorce/extremes_distribution_plots.pdf">Open source ↗</a>
+<span class="figure-number">FIG. 04</span>Presentation-material comparison of GEV and BGEV fits across three variables and both tails. The original parameter labels and signed-minimum convention are retained; these panels are separate from the article diagnostics above. <a href="../assets/img/research/04-sorce/extremes_distribution_plots.pdf">Open source ↗</a>
 </figcaption>
 </figure>
 </section>
@@ -146,15 +146,10 @@
 <div class="sorce-output-group">
 <h3>SORCE/XPS extremes</h3>
 <div class="output-rows">
-<a class="output-row" href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/abstract">
-<small>Accepted article, 2026</small>
+<a class="output-row" href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/full">
+<small>Published article, 2026</small>
 <strong>Extremes of solar spectral irradiance in the SORCE/XPS record</strong>
 <span>Frontiers ↗</span>
-</a>
-<a class="output-row" href="https://arxiv.org/abs/2608.30878">
-<small>Preprint, 2026</small>
-<strong>Extremes of solar spectral irradiance in the SORCE/XPS record</strong>
-<span>arXiv ↗</span>
 </a>
 <a class="output-row" href="https://doi.org/10.5281/zenodo.23269103">
 <small>Code and data, 2026</small>

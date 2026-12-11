@@ -17,15 +17,15 @@
   },
   {
     "name": "lower-tail-fit",
-    "source": "https://arxiv.org/pdf/2608.30878",
-    "page": 8,
+    "source": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/pdf",
+    "page": 12,
     "crop_points": [
-      80,
-      307,
-      515,
-      490
+      56,
+      395,
+      540,
+      607
     ],
     "width": 1600,
-    "height": 673
+    "height": 701
   }
 ]
