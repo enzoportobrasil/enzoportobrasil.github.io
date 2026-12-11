@@ -996,7 +996,6 @@ PPGEST/UnB Scientific Travel Funding|Auxílio a viagens científicas do PPGEST/U
 Competitive scientific travel support.|Apoio competitivo a viagens científicas.|Apoyo competitivo a viajes científicos.
 Awarded for research presentations at national and international scientific events from 2024 to 2026.|Concedido para apresentações de pesquisa em eventos científicos nacionais e internacionais de 2024 a 2026.|Concedido para presentaciones de investigación en eventos científicos nacionales e internacionales de 2024 a 2026.
 Poster|Pôster|Póster
-Accepted Poster|Pôster aceito|Póster aceptado
 Accepted Oral|Apresentação oral aceita|Presentación oral aceptada
 Oral (coauthor)|Oral (coautoria)|Oral (coautoría)
 2nd Pan-American Meeting on the Economics of Education, Fluminense Federal University, Niterói, Brazil|2º Encontro Pan-Americano de Economia da Educação, Universidade Federal Fluminense, Niterói, Brasil|2.º Encuentro Panamericano de Economía de la Educación, Universidade Federal Fluminense, Niterói, Brasil
@@ -1007,14 +1006,11 @@ Systematic and Measurement Errors across the Sciences: Astrostatistics and Data 
 69th Brazilian Statistics Meeting (RBras) and 21st SEAGRO, Vitória, Brazil|69ª Reunião Anual da RBras e 21º SEAGRO, Vitória, Brasil|69.ª Reunión Anual de la RBras y 21.º SEAGRO, Vitória, Brasil
 1st Brazil and Colombia Binational Colloquium on Probability and Statistics, Natal, Brazil|I Colóquio Binacional Brasil–Colômbia de Probabilidade e Estatística, Natal, Brasil|I Coloquio Binacional Brasil–Colombia de Probabilidad y Estadística, Natal, Brasil
 University of Brasília Undergraduate Research Congress, Brasília, Brazil|Congresso de Iniciação Científica da Universidade de Brasília, Brasília, Brasil|Congreso de Iniciación Científica de la Universidade de Brasília, Brasília, Brasil
-Brazilian Symposium on Probability and Statistics (SINAPE)|Simpósio Nacional de Probabilidade e Estatística (SINAPE)|Simpósio Nacional de Probabilidade e Estatística (SINAPE)
 50th Annual Meeting of ANPOCS|50º Encontro Anual da ANPOCS|50.º Encuentro Anual de la ANPOCS
 Submitted to Frontiers in Astronomy and Space Sciences, Astrostatistics topic.|Submetido a Frontiers in Astronomy and Space Sciences, tópico de Astroestatística.|Enviado a Frontiers in Astronomy and Space Sciences, tema de Astroestadística.
 Submitted to the Austrian Journal of Statistics.|Submetido ao Austrian Journal of Statistics.|Enviado al Austrian Journal of Statistics.
 Submitted to Advances in Statistical Climatology, Meteorology and Oceanography.|Submetido a Advances in Statistical Climatology, Meteorology and Oceanography.|Enviado a Advances in Statistical Climatology, Meteorology and Oceanography.
 Submitted to Statistics and Probability Letters.|Submetido a Statistics and Probability Letters.|Enviado a Statistics and Probability Letters.
-First-author manuscript in preparation; submission planned for Nov. 2026.|Manuscrito como primeiro autor em preparação; submissão prevista para nov. de 2026.|Manuscrito como primer autor en preparación; envío previsto para nov. de 2026.
-First-author manuscript in preparation; submission planned for Jan. 2027.|Manuscrito como primeiro autor em preparação; submissão prevista para jan. de 2027.|Manuscrito como primer autor en preparación; envío previsto para ene. de 2027.
 Revista Jurídica da Empresa Brasileira de Serviços Hospitalares, 2(2), 2025; published in Portuguese.|Revista Jurídica da Empresa Brasileira de Serviços Hospitalares, 2(2), 2025; publicado em português.|Revista Jurídica da Empresa Brasileira de Serviços Hospitalares, 2(2), 2025; publicado en portugués.
 Technical research note, Ipea, 2026; in Portuguese.|Nota técnica de pesquisa, Ipea, 2026; em português.|Nota técnica de investigación, Ipea, 2026; en portugués.
 Editorial review.|Avaliação editorial.|Evaluación editorial.
