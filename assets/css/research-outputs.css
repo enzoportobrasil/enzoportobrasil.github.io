@@ -9,7 +9,7 @@
 .research-outputs-page .outputs-hero-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: end; }
 .research-outputs-page .outputs-hero h1 { max-width: 9ch; margin-top: 0; font-size: clamp(4.1rem, 8.7vw, 8.5rem); line-height: .96; }
 .research-outputs-page:lang(pt-BR) .outputs-hero h1,
-.research-outpassets/css/research-outputs.cssuts-page:lang(es) .outputs-hero h1 { max-width: 100%; font-size: clamp(3rem, 6vw, 6.4rem); }
+.research-outputs-page:lang(es) .outputs-hero h1 { max-width: 100%; font-size: clamp(3rem, 6vw, 6.4rem); }
 .research-outputs-page .outputs-hero .lead { max-width: 31ch; margin: 0 0 8px; line-height: 1.65; }
 
 .research-outputs-page .outputs-block { padding-block: clamp(3rem, 5vw, 5rem); }
@@ -30,6 +30,7 @@
 .research-outputs-page .scholarly-row--unlinked > .scholarly-state { padding-top: 7px; }
 .research-outputs-page .scholarly-language { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; margin: 6px 0 0; color: var(--muted); font-size: .875rem; line-height: 1.7; }
 
+.research-outputs-page .outputs-published { padding-bottom: 0; }
 .research-outputs-page .outputs-development { padding-top: clamp(24px, 3vw, 48px); padding-bottom: 0; }
 .research-outputs-page .outputs-development .scholarly-title { font-size: clamp(1.4rem, 1.85vw, 1.75rem); }
 .research-outputs-page .outputs-development .scholarly-detail { margin-top: 16px; }

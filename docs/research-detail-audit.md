@@ -40,6 +40,9 @@ Other sources, read alongside existing repository presentations:
 
 - Solar: <https://arxiv.org/abs/2608.30878>, Figures 1 and 4. The mission record
   and tail diagnostics replace a workflow from a separate solar–atmospheric study.
+  On publication (Dec. 2026) the two tail figures were replaced by Figures 4 and 5
+  of the published article, <https://doi.org/10.3389/fspas.2026.1970861>, whose
+  estimates supersede the preprint's.
 - Missing data: <https://arxiv.org/abs/2602.04751>, Figures 1 and 2. The clean and
   contaminated benchmarks support the simulation setup; the prose distinguishes
   predictive performance from interval coverage and restricts claims to the design.

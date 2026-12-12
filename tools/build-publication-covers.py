@@ -32,7 +32,7 @@ RATIO = 113 / 80                                   # thumbnail frame height / wi
 THUMBS = [96, 160, 192, 200, 240, 288, 320, 480]   # phone 1x-3x and desktop 1x-3x
 PAGES = [900, 1400, 2000]                          # reading view
 COVERS = {
-    'sorce-preprint': ('https://arxiv.org/pdf/2608.30878', 1),
+    'sorce-frontiers': ('https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/pdf', 1),
     'imputation-preprint': ('https://arxiv.org/pdf/2602.04751', 1),
     'compound-preprint': ('https://arxiv.org/pdf/2608.10252', 1),
     'conditional-copula': ('https://arxiv.org/pdf/2607.26256', 1),
