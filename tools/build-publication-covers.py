@@ -40,6 +40,7 @@ COVERS = {
     'bsc': ('https://bdm.unb.br/bitstream/10483/38509/1/2023_EnzoPortoBrasil_tcc.pdf', 1),
     'pibic': ('assets/img/apresentacoes/pibic-2022/documents/dichotomous-imputation-full-text.pdf', 1),
     'ipea-td3261': ('assets/img/apresentacoes/panamerican-education-2026/documents/full-time-education-expansion-discussion-paper.pdf', 1),
+    'anpocs-paper': ('assets/img/apresentacoes/anpocs-2026/documents/full-time-education-fundeb-paper.pdf', 1),
     'hu-labor-relations': ('https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/revista-juridica-da-hu-brasil/numero-atual/revista-juridica-da-ebserh-v2n2-dez2025.pdf', 72),
     'msc-dissertation': ('_source-materials/covers/msc-dissertation-p1.pdf', 1),
     'ipea-eti-dashboard': ('_source-materials/covers/ipea-eti-dashboard-p1.pdf', 1),

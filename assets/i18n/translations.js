@@ -882,7 +882,14 @@ Download report ↓|Baixar relatório ↓|Descargar informe ↓
 Download certificate ↓|Baixar certificado ↓|Descargar certificado ↓
 Related research ↗|Pesquisa relacionada ↗|Investigación relacionada ↗
 Recorded presentation, Portuguese, 4 min 48 s|Apresentação gravada, Português, 4 min 48 s|Presentación grabada, Portugués, 4 min 48 s
-Full-time education in Brazil: funding, expansion and challenges under Fundeb|Educação em tempo integral no Brasil: financiamento, expansão e desafios no âmbito do Fundeb|Educación a tiempo completo en Brasil: financiación, expansión y desafíos en el marco del Fundeb
+Full-time education in Brazil: financing, expansion, and challenges in light of Fundeb|Educação em tempo integral no Brasil: financiamento, expansão e desafios à luz do Fundeb|Educación a tiempo completo en Brasil: financiación, expansión y desafíos a la luz del Fundeb
+Presented by Ana Beatriz Severo Xavier.|Apresentado por Ana Beatriz Severo Xavier.|Presentado por Ana Beatriz Severo Xavier.
+View paper (PDF)|Ver artigo (PDF)|Ver artículo (PDF)
+Book launch (YouTube)|Lançamento do livro (YouTube)|Presentación del libro (YouTube)
+Book launch (YouTube) ↗|Lançamento do livro (YouTube) ↗|Presentación del libro (YouTube) ↗
+Event page|Página do evento|Página del evento
+Related paper presented at ANPOCS 2026 →|Trabalho relacionado apresentado na ANPOCS 2026 →|Trabajo relacionado presentado en la ANPOCS 2026 →
+Full paper, 23 pages, in Portuguese (PDF, 650 KB). A related version was published as chapter 11 of the book Novo Fundeb (Ipea; Inep, 2026).|Artigo completo, 23 páginas, em português (PDF, 650 KB). Uma versão relacionada foi publicada como capítulo 11 do livro Novo Fundeb (Ipea; Inep, 2026).|Artículo completo, 23 páginas, en portugués (PDF, 650 KB). Una versión relacionada se publicó como capítulo 11 del libro Novo Fundeb (Ipea; Inep, 2026).
 50th Annual ANPOCS Meeting, Working Group 70: Education, Institutions and Inequalities|50º Encontro Anual da ANPOCS, GT 70: Educação, Instituições e Desigualdades|50.º Encuentro Anual de la ANPOCS, Grupo de Trabajo 70: Educación, Instituciones y Desigualdades
 The expansion of full-time education in Brazil (2007–2024): federal programmes, funding and enrolment patterns|A expansão da educação em tempo integral no Brasil (2007–2024): programas federais, financiamento e padrões de matrícula|La expansión de la educación a tiempo completo en Brasil (2007–2024): programas federales, financiación y patrones de matrícula
 2nd Pan-American Meeting on the Economics of Education|2º Encontro Pan-Americano de Economia da Educação|2.º Encuentro Panamericano de Economía de la Educación
