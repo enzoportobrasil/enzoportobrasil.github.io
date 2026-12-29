@@ -34,7 +34,9 @@ PAGES = [900, 1400, 2000]                          # reading view
 COVERS = {
     'sorce-preprint': ('https://arxiv.org/pdf/2608.30878', 1),
     'sorce-article': ('https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/pdf', 1),
-    'imputation-preprint': ('https://arxiv.org/pdf/2602.04751', 1),
+    # Revised version as submitted to arXiv on 29 Dec 2026; switch back to
+    # https://arxiv.org/pdf/2602.04751 once arXiv announces it.
+    'imputation-preprint': ('_source-materials/covers/imputation-preprint-p1.pdf', 1),
     'euclid-galaxy-sizes': ('https://arxiv.org/pdf/2612.43782', 1),
     'compound-preprint': ('https://arxiv.org/pdf/2608.10252', 1),
     'conditional-copula': ('https://arxiv.org/pdf/2607.26256', 1),

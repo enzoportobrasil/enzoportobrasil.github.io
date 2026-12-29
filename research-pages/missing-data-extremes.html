@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="../assets/js/preferences.js">
 </script>
-<meta name="description" content="Research area spanning missing-data mechanisms, predictive modelling, simulation and multiple imputation under extreme observations.">
+<meta name="description" content="Research area spanning missing-data mechanisms, predictive modelling, simulation and multiple imputation under gross-error contamination.">
 <meta name="theme-color" content="#bb4d00">
 <title>Imputation &amp; Missing Data</title>
 <link rel="stylesheet" href="../assets/css/styles.css">
@@ -14,7 +14,7 @@
 <link rel="canonical" href="https://enzoportobrasil.github.io/research-pages/missing-data-extremes.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Imputation &amp; Missing Data">
-<meta property="og:description" content="Research area spanning missing-data mechanisms, predictive modelling, simulation and multiple imputation under extreme observations.">
+<meta property="og:description" content="Research area spanning missing-data mechanisms, predictive modelling, simulation and multiple imputation under gross-error contamination.">
 <meta property="og:url" content="https://enzoportobrasil.github.io/research-pages/missing-data-extremes.html">
 </head>
 <body>
@@ -49,7 +49,7 @@
 <a href="../research-overview.html">Research</a> / Imputation &amp; Missing Data</div>
 <div class="eyebrow">Research area, 2022–2026</div>
 <h1 lang="en">Imputation &amp; Missing Data</h1>
-<p class="lead">Missing data mechanisms, predictive modelling and simulation evaluation, from undergraduate research to multiple imputation in the presence of extreme and noisy observations. This area brings together papers, presentations and the experiments behind them.</p>
+<p class="lead">Missing data mechanisms, predictive modelling and simulation evaluation, from undergraduate research to multiple imputation under gross-error contamination. This area brings together papers, presentations and the experiments behind them.</p>
 <div class="hero-actions">
 <a class="button primary" href="#area-outputs">Explore the work ↓</a>
 <a href="#area-methods">Themes and methods ↓</a>
@@ -60,7 +60,7 @@
 <div class="container">
 <div class="area-intro content">
 <h2>A question carried across several studies</h2>
-<p>The early work examined how statistical models recover missing values in controlled settings. The PIBIC study focused on dichotomous variables; the undergraduate thesis broadened the comparison of imputation strategies across variables of different statistical natures, including quantitative, count, and categorical data. Later work asks how those strategies behave when incomplete data also contain other systematic errors.</p>
+<p>The early work examined how statistical models recover missing values in controlled settings. The PIBIC study focused on dichotomous variables; the undergraduate thesis broadened the comparison of imputation strategies across variables of different statistical natures, including quantitative, count, and categorical data. Later work asks how those strategies behave when incomplete data also contain gross errors.</p>
 </div>
 <div class="area-visuals">
 <figure class="research-figure">
@@ -74,7 +74,7 @@
 <a href="../assets/img/research/03-imputation-extremes/n_80_200_graficos.1_mesclado.pdf" aria-label="Open original figure: Predictive MSE densities, method-wise boxplots and quantile diagnostics for clean data and data with extreme values.">
 <img src="../assets/img/research/area-hubs/imputation-diagnostics-1600.webp" srcset="../assets/img/research/area-hubs/imputation-diagnostics-800.webp 800w, ../assets/img/research/area-hubs/imputation-diagnostics-1600.webp 1600w" sizes="(max-width: 650px) calc(100vw - 36px), 1100px" width="1600" height="1044" alt="Predictive MSE densities, method-wise boxplots and quantile diagnostics for clean data and data with extreme values." loading="lazy" decoding="async">
 </a>
-<figcaption>A later simulation setting: n = 80, with clean and contaminated data shown separately. First page of the n = 80/200 diagnostic collection; the full PDF contains 32 pages. <a href="../assets/img/research/03-imputation-extremes/n_80_200_graficos.1_mesclado.pdf">Open PDF ↗</a>
+<figcaption>One of the first simulations with extreme values: n = 80, with clean and contaminated data shown separately. First page of the n = 80/200 diagnostic collection; the full PDF contains 32 pages. <a href="../assets/img/research/03-imputation-extremes/n_80_200_graficos.1_mesclado.pdf">Open PDF ↗</a>
 </figcaption>
 </figure>
 </div>
@@ -87,13 +87,16 @@
 <article class="hub-card">
 <a class="hub-card-link" href="https://arxiv.org/abs/2602.04751">
 <div class="hub-preview hub-preview--document">
-<img src="../assets/img/research/area-hubs/imputation-preprint-cover-1600.webp" alt="First page of Multiple Imputation Methods under Extreme Values." loading="lazy" decoding="async">
+<img src="../assets/img/research/area-hubs/imputation-preprint-cover-1600.webp" alt="First page of Multiple Imputation Methods under Gross-Error Contamination." loading="lazy" decoding="async">
 </div>
 <span class="hub-kind">Accepted article, Austrian Journal of Statistics, 2026</span>
 <h3>Multiple Imputation Methods under Gross-Error Contamination</h3>
 <p>Seven imputation procedures compared by Monte Carlo simulation, with and without gross-error contamination, through bias, RMSE and coverage.</p>
 <span class="hub-action">Read preprint ↗</span>
 </a>
+<div class="document-links">
+<a href="#article-figures">Figures from the article ↓</a>
+</div>
 </article>
 <article class="hub-card">
 <a class="hub-card-link" href="../assets/img/apresentacoes/emr-epbest-2025/documents/extremes-mice-poster.pdf">
@@ -162,10 +165,75 @@
 </article>
 </div>
 </section>
+<section class="container research-section" id="article-figures">
+<span class="section-label">Accepted article, Austrian Journal of Statistics, 2026</span>
+<h2>Figures from the accepted article</h2>
+<p>The accepted article treats the comparison as a problem of inference. Seven procedures from the R package mice are evaluated by bias, RMSE and interval coverage over 1000 replicates per scenario, in clean samples and in paired samples where 10% of the rows were replaced by gross errors. The contaminated rows are a stress test for imputation and analysis; they do not represent population tails or extreme value modelling.</p>
+<div class="hub-group">
+<h3>Study design</h3>
+<div class="area-visuals">
+<figure class="research-figure">
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_1_workflow.pdf" aria-label="Open original figure: Flow diagram of the nested Monte Carlo design, from the clean sample and its contaminated twin to imputation, analysis and pooling.">
+<img src="../assets/img/research/area-hubs/ajs-design-1600.webp" srcset="../assets/img/research/area-hubs/ajs-design-800.webp 800w, ../assets/img/research/area-hubs/ajs-design-1600.webp 1600w" sizes="(max-width: 650px) calc(100vw - 36px), 1100px" width="1600" height="1070" alt="Flow diagram of the nested Monte Carlo design, from the clean sample and its contaminated twin to imputation, analysis and pooling." loading="lazy" decoding="async">
+</a>
+<figcaption>Figure 1. The nested Monte Carlo design. Each replicate draws a clean sample, builds its contaminated twin, removes values of x₂ in both and gives the same incomplete data to every procedure. <a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_1_workflow.pdf">Open PDF ↗</a>
+</figcaption>
+</figure>
+<figure class="research-figure">
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_2_contamination.pdf" aria-label="Open original figure: Scatter plots of one paired sample showing twenty cases moved to two points three standard deviations from the clean-sample mean.">
+<img src="../assets/img/research/area-hubs/ajs-contamination-1600.webp" srcset="../assets/img/research/area-hubs/ajs-contamination-800.webp 800w, ../assets/img/research/area-hubs/ajs-contamination-1600.webp 1600w" sizes="(max-width: 650px) calc(100vw - 36px), 1100px" width="1600" height="905" alt="Scatter plots of one paired sample showing twenty cases moved to two points three standard deviations from the clean-sample mean." loading="lazy" decoding="async">
+</a>
+<figcaption>Figure 2. Contamination in one paired sample of n = 200. Twenty cases are moved to the clean-sample mean plus or minus 3 standard deviations; the other 180 are identical in both twins. <a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_2_contamination.pdf">Open PDF ↗</a>
+</figcaption>
+</figure>
+</div>
+</div>
+<div class="hub-group">
+<h3>Main results</h3>
+<div class="area-visuals area-visuals--three">
+<figure class="research-figure">
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_3_rmse_sample_size.pdf" aria-label="Open original figure: Line charts of the RMSE of the coefficient of x₂ against sample size for seven imputation procedures, in clean and contaminated data.">
+<img src="../assets/img/research/area-hubs/ajs-rmse-1600.webp" srcset="../assets/img/research/area-hubs/ajs-rmse-800.webp 800w, ../assets/img/research/area-hubs/ajs-rmse-1600.webp 1600w" sizes="(max-width: 650px) calc(100vw - 36px), 1100px" width="1600" height="864" alt="Line charts of the RMSE of the coefficient of x₂ against sample size for seven imputation procedures, in clean and contaminated data." loading="lazy" decoding="async">
+</a>
+<figcaption>Figure 3. RMSE of the coefficient of x₂ by sample size under MCAR, in clean (a) and contaminated (b) data. The stochastic procedures differ most at n = 40 under contamination. <a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_3_rmse_sample_size.pdf">Open PDF ↗</a>
+</figcaption>
+</figure>
+<figure class="research-figure">
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_4_coverage.pdf" aria-label="Open original figure: Line charts of empirical coverage of the 95% interval against sample size for seven imputation procedures, in clean and contaminated data.">
+<img src="../assets/img/research/area-hubs/ajs-coverage-1600.webp" srcset="../assets/img/research/area-hubs/ajs-coverage-800.webp 800w, ../assets/img/research/area-hubs/ajs-coverage-1600.webp 1600w" sizes="(max-width: 650px) calc(100vw - 36px), 1100px" width="1600" height="1316" alt="Line charts of empirical coverage of the 95% interval against sample size for seven imputation procedures, in clean and contaminated data." loading="lazy" decoding="async">
+</a>
+<figcaption>Figure 4. Coverage of the nominal 95% interval for the same coefficient. Under contamination the complete-data benchmark falls below 95% at n = 200 and 500, so coverage is read against that benchmark. <a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_4_coverage.pdf">Open PDF ↗</a>
+</figcaption>
+</figure>
+<figure class="research-figure">
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_5_mcar_mar.pdf" aria-label="Open original figure: Dot plots of bias, RMSE and coverage for each procedure at n = 200, comparing MCAR and MAR in clean and contaminated data.">
+<img src="../assets/img/research/area-hubs/ajs-mcar-mar-1600.webp" srcset="../assets/img/research/area-hubs/ajs-mcar-mar-800.webp 800w, ../assets/img/research/area-hubs/ajs-mcar-mar-1600.webp 1600w" sizes="(max-width: 650px) calc(100vw - 36px), 1100px" width="1600" height="1223" alt="Dot plots of bias, RMSE and coverage for each procedure at n = 200, comparing MCAR and MAR in clean and contaminated data." loading="lazy" decoding="async">
+</a>
+<figcaption>Figure 5. MCAR and the implemented MAR mechanism at n = 200. Under MAR with contamination, bias, RMSE and coverage worsen most for pmm, rf and cart. <a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_5_mcar_mar.pdf">Open PDF ↗</a>
+</figcaption>
+</figure>
+</div>
+</div>
+<div class="hub-group">
+<h3>Supplementary figures</h3>
+<p>One paired sample in full, and the estimation errors of each replicate for the coefficient of x₂ (S2 and S3) and for the mean of x₂ (S4 and S5).</p>
+<div class="document-links">
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_S1_relationships.pdf">S1: one paired sample, clean and contaminated ↗</a>
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_S2a_error_beta2_MCAR_n40.pdf">S2a: β₂, MCAR, n = 40 ↗</a>
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_S2b_error_beta2_MCAR_n200.pdf">S2b: β₂, MCAR, n = 200 ↗</a>
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_S3a_error_beta2_MCAR_n500.pdf">S3a: β₂, MCAR, n = 500 ↗</a>
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_S3b_error_beta2_MAR_n200.pdf">S3b: β₂, MAR, n = 200 ↗</a>
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_S4a_error_mu_x2_MCAR_n40.pdf">S4a: mean of x₂, MCAR, n = 40 ↗</a>
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_S4b_error_mu_x2_MCAR_n200.pdf">S4b: mean of x₂, MCAR, n = 200 ↗</a>
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_S5a_error_mu_x2_MCAR_n500.pdf">S5a: mean of x₂, MCAR, n = 500 ↗</a>
+<a href="../assets/img/research/03-imputation-extremes/ajs-2026/fig_S5b_error_mu_x2_MAR_n200.pdf">S5b: mean of x₂, MAR, n = 200 ↗</a>
+</div>
+</div>
+</section>
 <section class="container research-section" id="simulation-materials">
 <span class="section-label">Supporting material</span>
-<h2>Simulation materials</h2>
-<p>During the simulation studies, graphical reports were generated to examine imputation performance across sample sizes and settings. The collections below include examples of diagnostics and results beyond the figures selected on this page.</p>
+<h2>Earlier simulation materials</h2>
+<p>These graphical reports come from the first simulations with extreme values, which ran 50 replicates per setting and compared the methods by predictive MSE. The accepted article uses a different design, shown in the figures above, so the reports stay here as a record of that earlier stage.</p>
 <div class="document-links">
 <a href="../assets/img/research/03-imputation-extremes/n_20_40_graficos.1_mesclado.pdf">n = 20 and 40 (PDF) ↗</a>
 <a href="../assets/img/research/03-imputation-extremes/n_80_200_graficos.1_mesclado.pdf">n = 80 and 200 (PDF) ↗</a>
@@ -186,7 +254,7 @@
 </section>
 <section class="research-section area-closing">
 <h2>Beyond filling the gaps</h2>
-<p>The later work extends the original question rather than closing it. Good prediction does not automatically imply well calibrated uncertainty, and larger samples do not necessarily remove the effects of extreme contamination. Those distinctions connect the early experiments to the continuing study of imputation as a modelling choice.</p>
+<p>The later work extends the original question rather than closing it. Good prediction does not automatically imply well calibrated uncertainty, and larger samples do not necessarily remove the effects of contamination. Those distinctions connect the early experiments to the continuing study of imputation as a modelling choice.</p>
 </section>
 </div>
 </main>
