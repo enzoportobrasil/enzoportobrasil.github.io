@@ -458,9 +458,7 @@ Advisor|Orientadora|Directora
 Co-advisor|Coorientador|Codirector
 Original title|Título original|Título original
 Selected figures|Figuras selecionadas|Figuras seleccionadas
-The BGEV distribution|A distribuição BGEV|La distribución BGEV
 Probability density (left) and cumulative distribution (right) for μ = 0, ϱ = 1 and ξ = 0, with varying δ. Dissertation, Figure 2.2.|Densidade de probabilidade (à esquerda) e distribuição acumulada (à direita) para μ = 0, ϱ = 1 e ξ = 0, variando δ. Dissertação, Figura 2.2.|Densidad de probabilidad (izquierda) y distribución acumulada (derecha) para μ = 0, ϱ = 1 y ξ = 0, variando δ. Tesis, Figura 2.2.
-Spatial simulation|Simulação espacial|Simulación espacial
 True and estimated BGEV parameter surfaces in scenario C3: 20 locations and 200 extreme observations per location. Dissertation, Figure 4.17.|Superfícies verdadeiras e estimadas dos parâmetros BGEV no cenário C3: 20 locais e 200 observações extremas por local. Dissertação, Figura 4.17.|Superficies verdaderas y estimadas de los parámetros BGEV en el escenario C3: 20 ubicaciones y 200 observaciones extremas por ubicación. Tesis, Figura 4.17.
 Amazon application|Aplicação na Amazônia|Aplicación en la Amazonía
 Estimated 2-, 5- and 10-year return levels for quarterly maxima of relative humidity deficit (%). Dissertation, Figure 5.10.|Níveis de retorno estimados de 2, 5 e 10 anos para máximos trimestrais de déficit de umidade relativa (%). Dissertação, Figura 5.10.|Niveles de retorno estimados de 2, 5 y 10 años para máximos trimestrales del déficit de humedad relativa (%). Tesis, Figura 5.10.
@@ -496,7 +494,6 @@ Enlarge image|Ampliar imagem|Ampliar imagen
 Enlarge photograph|Ampliar fotografia|Ampliar fotografía
 Open figure PDF|Abrir figura em PDF|Abrir figura en PDF
 Open complete poster PDF|Abrir pôster completo em PDF|Abrir póster completo en PDF
-Open original figure|Abrir figura original|Abrir figura original
 Enzo pointing to distribution plots on a screen while participants watch.|Enzo apontando para gráficos de distribuições em uma tela diante dos participantes.|Enzo señalando gráficos de distribuciones en una pantalla ante los participantes.
 Enzo smiling and gesturing beside the presentation screen in a seminar room.|Enzo sorrindo e gesticulando ao lado da tela de apresentação em uma sala de seminários.|Enzo sonriendo y gesticulando junto a la pantalla de presentación en una sala de seminarios.
 Slide comparing rare events with extreme values using a probability density and a time series.|Slide comparando eventos raros com valores extremos por meio de uma densidade de probabilidade e uma série temporal.|Diapositiva que compara eventos raros con valores extremos mediante una densidad de probabilidad y una serie temporal.
