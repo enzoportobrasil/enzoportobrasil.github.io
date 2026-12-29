@@ -39,7 +39,7 @@
   zoomOut.addEventListener('click', () => zoom(scale / 1.5));
   close.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  dialog.addEventListener('close', () => image.removeAttribute('src'));
+  dialog.addEventListener('close', () => { if (!dialog.open) image.removeAttribute('src'); });
   dialog.addEventListener('keydown', event => {
     if (event.metaKey || event.ctrlKey || event.altKey) return;
     if (event.key === '+' || event.key === '=') zoom(scale * 1.5);
@@ -68,12 +68,17 @@
     event.preventDefault();
     const thumb = link.querySelector('img');
     const text = link.closest('figure').querySelector('figcaption').cloneNode(true);
-    title.textContent = text.querySelector('strong').textContent.trim().replace(/\.$/, '');
-    text.querySelectorAll('strong, a').forEach(node => node.remove());
-    caption.textContent = text.textContent.trim();
+    // Title: the figure number, if any, and the first sentence of the caption.
+    const number = text.querySelector('.figure-number');
+    text.querySelectorAll('.figure-number, a').forEach(node => node.remove());
+    const full = text.textContent.replace(/\s+/g, ' ').trim();
+    const lead = text.querySelector('strong')?.textContent.trim() || full.split(/(?<=\.) /)[0];
+    title.textContent = (number ? `${number.textContent.trim()}. ` : '') + lead.replace(/\.$/, '');
+    caption.textContent = full.slice(lead.length).trim();
     ratio = thumb.getAttribute('width') / thumb.getAttribute('height');
     image.style.aspectRatio = ratio;
     image.alt = thumb.alt;
+    image.removeAttribute('src');   // never show the previous figure while this one loads
     image.src = link.href;
     zoomIn.setAttribute('aria-label', label('Zoom in'));
     zoomOut.setAttribute('aria-label', label('Zoom out'));
