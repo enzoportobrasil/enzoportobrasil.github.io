@@ -1027,8 +1027,6 @@ Submitted manuscript|Manuscrito submetido|Manuscrito enviado
 submitted to|submetido a|enviado a
 Submitted to Statistics and Data Science in Imaging, special issue “Statistics for Astronomical Imaging Data”.|Submetido a Statistics and Data Science in Imaging, edição especial “Statistics for Astronomical Imaging Data”.|Enviado a Statistics and Data Science in Imaging, número especial “Statistics for Astronomical Imaging Data”.
 Both authors contributed equally.|Ambos os autores contribuíram igualmente.|Ambos autores contribuyeron por igual.
-Both authors contributed equally. arXiv preprint coming soon.|Ambos os autores contribuíram igualmente. Preprint no arXiv em breve.|Ambos autores contribuyeron por igual. Preprint en arXiv próximamente.
-arXiv preprint coming soon|Preprint no arXiv em breve|Preprint en arXiv próximamente
 Revista Jurídica da Empresa Brasileira de Serviços Hospitalares, 2(2), 2025; published in Portuguese.|Revista Jurídica da Empresa Brasileira de Serviços Hospitalares, 2(2), 2025; publicado em português.|Revista Jurídica da Empresa Brasileira de Serviços Hospitalares, 2(2), 2025; publicado en portugués.
 Technical research note, Ipea, 2026; in Portuguese.|Nota técnica de pesquisa, Ipea, 2026; em português.|Nota técnica de investigación, Ipea, 2026; en portugués.
 Editorial review.|Avaliação editorial.|Evaluación editorial.

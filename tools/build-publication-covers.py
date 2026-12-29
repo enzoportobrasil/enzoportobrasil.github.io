@@ -35,7 +35,7 @@ COVERS = {
     'sorce-preprint': ('https://arxiv.org/pdf/2608.30878', 1),
     'sorce-article': ('https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1970861/pdf', 1),
     'imputation-preprint': ('https://arxiv.org/pdf/2602.04751', 1),
-    'euclid-galaxy-sizes': ('_source-materials/covers/euclid-galaxy-sizes-p1.pdf', 1),
+    'euclid-galaxy-sizes': ('https://arxiv.org/pdf/2612.43782', 1),
     'compound-preprint': ('https://arxiv.org/pdf/2608.10252', 1),
     'conditional-copula': ('https://arxiv.org/pdf/2607.26256', 1),
     'bsc': ('https://bdm.unb.br/bitstream/10483/38509/1/2023_EnzoPortoBrasil_tcc.pdf', 1),
